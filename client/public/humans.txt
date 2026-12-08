@@ -1,0 +1,8 @@
+/* TEAM */
+Design & Development: mydesignnexus
+Site: https://www.mydesignnexus.in/
+WhatsApp Contact: +91 8861 241984
+
+/* SITE */
+Product: Kivi (ಕಿವಿ) — AI Voice Agent QA & Monitoring Platform
+Standards: HTML5, CSS3, TypeScript, React, Express, Drizzle ORM, WCAG 2.2 AA

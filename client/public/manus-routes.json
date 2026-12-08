@@ -1,0 +1,33 @@
+{
+  "routes": [
+    { "path": "/", "title": "Kivi — Voice AI Quality & Monitoring" },
+    { "path": "/guides", "title": "Product Guides & Chapter Clips" },
+    { "path": "/r/:token", "title": "Shared Client Reliability Report" },
+    { "path": "/privacy", "title": "Privacy Policy" },
+    { "path": "/terms", "title": "Terms of Service" },
+    { "path": "/login", "title": "Sign In" },
+    { "path": "/signup", "title": "Create Account" },
+    { "path": "/forgot-password", "title": "Reset Password" },
+    { "path": "/invite/:token", "title": "Accept Workspace Invite" },
+    { "path": "/onboarding", "title": "Workspace Onboarding" },
+    { "path": "/app", "title": "Overview" },
+    { "path": "/app/calls", "title": "Calls" },
+    { "path": "/app/calls/:id", "title": "Call Replay" },
+    { "path": "/app/failures", "title": "Failures & Regressions" },
+    { "path": "/app/review", "title": "Review Queue" },
+    { "path": "/app/tests", "title": "Release Tests" },
+    { "path": "/app/tests/:id", "title": "Test Suite Detail" },
+    { "path": "/app/incidents", "title": "Incidents & Alerts" },
+    { "path": "/app/incidents/:id", "title": "Incident Timeline" },
+    { "path": "/app/agents", "title": "Voice Agents" },
+    { "path": "/app/agents/:id", "title": "Agent Detail" },
+    { "path": "/app/reports", "title": "Client Reports" },
+    { "path": "/app/clients", "title": "Clients" },
+    { "path": "/app/upload", "title": "Upload Call" },
+    { "path": "/app/activity", "title": "Activity & Audit Log" },
+    { "path": "/app/settings", "title": "Workspace Settings" },
+    { "path": "/app/design-system", "title": "Design System" },
+    { "path": "/app/about", "title": "About Kivi" },
+    { "path": "/admin", "title": "Platform Admin Console" }
+  ]
+}

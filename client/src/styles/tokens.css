@@ -1,0 +1,83 @@
+/*!
+ * Kivi · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+:root,
+.dark {
+  color-scheme: dark;
+  --paper: #0B0F14;
+  --surface: #121820;
+  --surface-2: #19212C;
+  --line: #26303D;
+  --ink: #E6ECF3;
+  --ink-2: #93A0B2;
+  --primary: #5B9BFF;
+  --on-primary: #04122E;
+  --good: #3FCB8B;
+  --review: #F2C14E;
+  --failing: #FF6B6B;
+  --caller: #F2A65A;
+  --agent: #7FD1C1;
+
+  --shadow-1: 0px 2px 3px -1px rgba(0, 0, 0, 0.35), 0px 1px 0px 0px rgba(255, 255, 255, 0.03), 0px 0px 0px 1px rgba(38, 48, 61, 0.9);
+  --shadow-2: 0px 0px 0px 1px rgba(38, 48, 61, 0.9), 0px 6px 12px -3px rgba(0, 0, 0, 0.45), 0px 20px 36px -12px rgba(0, 0, 0, 0.6);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --font-sans: 'Onest', 'Noto Sans Kannada', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Map shadcn/ui semantic variables to Kivi tokens */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--failing);
+  --destructive-foreground: #04122E;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--primary);
+  --radius: 10px;
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--primary);
+}
+
+.light {
+  color-scheme: light;
+  --paper: #F7F9FC;
+  --surface: #FFFFFF;
+  --surface-2: #EEF2F7;
+  --line: #D9E0EA;
+  --ink: #111827;
+  --ink-2: #576174;
+  --primary: #1F5FD6;
+  --on-primary: #FFFFFF;
+  --good: #1E7A4C;
+  --review: #8A5D00;
+  --failing: #B42318;
+  --caller: #A65A00;
+  --agent: #1E7A6E;
+
+  --shadow-1: 0px 2px 3px -1px rgba(0, 0, 0, 0.08), 0px 1px 0px 0px rgba(25, 28, 33, 0.02), 0px 0px 0px 1px rgba(217, 224, 234, 0.9);
+  --shadow-2: 0px 0px 0px 1px rgba(0, 0, 0, 0.06), 0px 3px 6px -1.5px rgba(0, 0, 0, 0.06), 0px 12px 24px -6px rgba(0, 0, 0, 0.08), 0px 24px 48px -12px rgba(0, 0, 0, 0.1);
+
+  --destructive-foreground: #FFFFFF;
+}
